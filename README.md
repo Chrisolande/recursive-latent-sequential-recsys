@@ -8,7 +8,9 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e" alt="License"></a>
 </p>
 
-Dual-loop recursive sequential recommender (`PyTorch Lightning`) with `all-MiniLM-L6-v2` 384-d item embeddings and W&B Bayesian hyperparameter sweeps, benchmarked on Amazon **Luxury Beauty**.
+**RefineRec** is a sequential recommender system that predicts the next item a user will interact with from their past history. Instead of relying on item IDs alone (which fail on new products), it encodes product titles and descriptions into 384-dimensional embeddings (`all-MiniLM-L6-v2`) and refines a user preference vector over multiple gated recurrent steps before scoring candidate items.
+
+Built in **PyTorch Lightning** with Weights & Biases Bayesian sweeps, it is benchmarked on Amazon **Luxury Beauty** across 5 independent random seeds.
 
 ## 5-Seed Results (100-Candidate Ranking)
 
